@@ -1,0 +1,8 @@
+echo "venv/
+__pycache__/
+*.pyc
+.env
+*.faiss
+*.pt
+*.bin
+" > .gitignore
